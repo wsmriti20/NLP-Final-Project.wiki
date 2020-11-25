@@ -77,10 +77,11 @@ Depending on the information you would like to extract from the data, you can mo
 
 `if(i == 90):`
 
-    `print(feature_vector[1])`
+    print(feature_vector[1])
 
-    `print(self.data_frame[index].loc[90, self.data_frame[index].columns])`
+    print(self.data_frame[index].loc[90, self.data_frame[index].columns])
 
-    `break`
+    break`
 
 and change the if statement based on what data you would like to print from the feature vector for the 90th data point. I would recommend commenting out lines 155-156, as we've already discussed that we will not use data frames due to the slowdown they cause in processing.
+
