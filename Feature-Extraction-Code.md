@@ -68,3 +68,19 @@ The Entailment_System class is the main class which extracts the data and stores
 
 * read_data(_self_, _index_): This reads the data from one of our three files and stores each feature into _feature_vector_. The _index_ (0 - Training Set, 1 - Development Set, 2 - Test Set) is integer-valued. **(Arguments: Integer; Return Type: Void)**
 
+## How to Use
+To use this file, one must call the file from the command line and provide arguments to the locations of the .jsonl files for the training, validation, and testing sets, in that order. For example, if the data is in the same directory as your source file, you would call:
+
+`python source.py snli_1.0_train.jsonl snli_1.0_dev.jsonl snli_1.0_test.jsonl`
+
+Depending on the information you would like to extract from the data, you can modify the read_data function. If you would like to get information from a specific line, you can uncomment 
+
+`if(i == 90):`
+
+    `print(feature_vector[1])`
+
+    `print(self.data_frame[index].loc[90, self.data_frame[index].columns])`
+
+    `break`
+
+and change the if statement based on what data you would like to print from the feature vector for the 90th data point. I would recommend commenting out lines 155-156, as we've already discussed that we will not use data frames due to the slowdown they cause in processing.
