@@ -38,4 +38,13 @@ The _Node_ class is meant to be used within the _Tree_ class. It stores data for
 
 ## Tree Class
 
-The _Tree_ class is a structure which allows us to store trees which structures the
+The _Tree_ class is a structure which allows us to store trees which represents relationships within our sentence. These relationships can either be dependency-structure based or phrase-structure based.
+
+* init(_self_):
+    Instance Variables
+    *ROOT: 
+* find_node(_self_, id)
+* create_child(_self_, parent)
+* append_data (_self_, _node_, _char_, _mode_)
+* get_parent (_self_, _node_)
+* print_tree (_self_)
