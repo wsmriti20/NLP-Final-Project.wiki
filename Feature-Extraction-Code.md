@@ -31,4 +31,11 @@ This a bulleted-list of the structure of the code:
 ## Node Class
 
 The _Node_ class is meant to be used within the _Tree_ class. It stores data for the parsed trees. Each node has the following information:
-* ID - _An integer which ranges from 1 to the length of the tree, serving as an identifier.
+* ID - An integer which ranges from 1 to the length of the tree, serving as an identifier. **(Type: Integer)**
+* Parent - An integer which stores the ID of the node which is the parent of the given node instance. **(Type: Integer)**
+* Part-of-Speech Tag - If the tree for which this node is contained in is a phrase-structure tree, then this stores the POS tag of the given node. **(Type: String)**
+* Phrase -  If the tree for which this node is contained in is a phrase-structure tree, this will store a single word if the associated node is a leaf node, otherwise it will be blank. If the tree for which this node is contained in is a dependency-structure tree, it may store a group of words. **(Type: String)**
+
+## Tree Class
+
+The _Tree_ class is a structure which allows us to store trees which structures the
